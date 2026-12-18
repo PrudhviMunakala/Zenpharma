@@ -1,4 +1,5 @@
 # Terraform configuration for the dev environment of Zenpharma project
+#added some changes to test the git commit and push functionality
 locals {
   project = "pharma"
   env     = "dev"
