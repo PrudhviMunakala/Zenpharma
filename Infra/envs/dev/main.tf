@@ -1,3 +1,4 @@
+# Terraform configuration for the dev environment of Zenpharma project
 locals {
   project = "pharma"
   env     = "dev"
