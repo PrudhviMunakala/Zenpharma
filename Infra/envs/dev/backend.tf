@@ -8,4 +8,3 @@ terraform {
   }
 }
 
-# added comment to test the pipeline
