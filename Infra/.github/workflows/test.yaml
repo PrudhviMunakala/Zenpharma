@@ -1,7 +1,10 @@
 name: test pipeline
 on:
   push:
-    branches: [main] # the target branch, not your feature branch
+    branches: [main]
+    paths:
+      - "Infra/envs/dev/**"
+      - "Infra/modules/**"
   workflow_dispatch:
 
 jobs:
