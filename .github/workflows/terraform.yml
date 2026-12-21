@@ -8,13 +8,13 @@ on:
   push:
     branches: [main]
     paths:
-      - "envs/dev/**"
-      - "modules/**"
+      - "Infra/envs/dev/**"
+      - "Infra/modules/**"
   pull_request:
     branches: [main]
     paths:
-      - "envs/dev/**"
-      - "modules/**"
+      - "Infra/envs/dev/**"
+      - "Infra/modules/**"
   workflow_dispatch:
     inputs:
       action:
