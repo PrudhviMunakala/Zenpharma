@@ -1,0 +1,12 @@
+name: test pipeline
+on:
+  push:
+    branches: [main] # the target branch, not your feature branch
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "Pipeline triggered"
